@@ -26,8 +26,8 @@ body {
   background-color: #000000;
 }
 
-.letters-heading {
-  margin-bottom: 2rem;
+.section .content.letters-heading {
+  margin-bottom: 8rem;
 }
 
 .letters-heading + #posts-container {
@@ -95,6 +95,11 @@ h5,
   font-size: 1.125rem;
   font-weight: var(--heading-weight-medium);
   line-height: 1.4;
+}
+
+#posts-container .post-item .title.is-5 {
+  font-size: 1.5rem;
+  line-height: 1.2;
 }
 
 h6,

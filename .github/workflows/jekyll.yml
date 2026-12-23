@@ -37,7 +37,7 @@ jobs:
         # https://github.com/ruby/setup-ruby/releases/tag/v1.207.0
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3.8' # match Gemfile Ruby version
+          ruby-version: '3.3' # use the latest available patch in the 3.3 series
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 2 # Increment this number if you need to re-download cached gems
       - name: Regenerate bundler bin stubs
