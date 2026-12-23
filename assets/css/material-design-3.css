@@ -1,0 +1,107 @@
+:root {
+  --md-sys-color-primary: #a0dce3;
+  --md-sys-color-on-primary: #00363d;
+  --md-sys-color-primary-container: #004f58;
+  --md-sys-color-on-primary-container: #bcebf1;
+  --md-sys-color-secondary: #b1cbd0;
+  --md-sys-color-surface: #000000;
+  --md-sys-color-surface-container: #1c2729;
+  --md-sys-color-on-surface: #dce4e5;
+  --md-sys-color-on-surface-variant: #bdc9cb;
+  --md-sys-color-outline: #859395;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-typescale-title-large-size: 1.75rem;
+  --md-sys-typescale-title-medium-size: 1.125rem;
+  --md-sys-typescale-body-large-size: 1rem;
+}
+
+.md3-cta {
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  color-scheme: dark;
+  padding: 3rem 1.5rem;
+}
+
+.md3-cta__inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  margin: 0 auto;
+  max-width: 72rem;
+}
+
+.md3-cta__column {
+  min-width: 0;
+}
+
+.md3-cta__content {
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.md3-cta__name,
+.md3-cta__title {
+  color: var(--md-sys-color-on-surface);
+  font-size: var(--md-sys-typescale-title-large-size);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+}
+
+.md3-cta__subtitle {
+  color: var(--md-sys-color-secondary);
+  font-size: var(--md-sys-typescale-title-medium-size);
+  margin: 0 0 1rem;
+}
+
+.md3-cta__copy {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: var(--md-sys-typescale-body-large-size);
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+}
+
+.md3-social-links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.md3-social-link {
+  align-items: center;
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--md-sys-shape-corner-medium);
+  display: inline-flex;
+  height: 2.75rem;
+  justify-content: center;
+  width: 2.75rem;
+}
+
+.md3-social-link img {
+  display: block;
+  height: 1.25rem;
+  width: 1.25rem;
+}
+
+.md3-social-link:focus-visible {
+  outline: 2px solid var(--md-sys-color-primary);
+  outline-offset: 3px;
+}
+
+.md3-cta__column--subscribe .iframe-wrapper {
+  border-radius: var(--md-sys-shape-corner-large);
+  overflow: hidden;
+}
+
+@media (max-width: 48rem) {
+  .md3-cta {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .md3-cta__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}

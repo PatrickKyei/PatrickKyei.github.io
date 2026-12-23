@@ -79,28 +79,27 @@ If you asked me to give you a plan for your life I couldn't. I don't have your f
 That is why I want you to take this little exercise personal. You'll come out of it with a streamlined plan that fits you perfectly. Taking into account your unique experiences. 
 
 - **Clarify Your Values:** What truly matters to you? Is it freedom, impact, creativity? Find the underlying drive in the things you can’t pull yourself away from.
+- **Define Your Vision:** What does your ideal life look like in 5, 10, or 20 years? A compelling 
+vision provides a North Star, guiding your actions and decisions.
 
-- **Define Your Vision:** What does your ideal life look like in 5, 10, or 20 years? A compelling vision provides a North Star, guiding your actions and decisions.
-  
-  Visualizing yourself living in a beautiful home, surrounded by loved ones, doing work you enjoy.
+Visualizing yourself living in a beautiful home, surrounded by loved ones, doing work you enjoy.
 
 - **Set SMART Goals:** Specific, Measurable, Achievable, Relevant, Time-bound. SMART goals transform vague aspirations into concrete action plans. Instead of "I want to be rich," set a goal like "I will increase my income by 20% in the next 6 months."
-
 - **Break Goals Down into Actionable Steps:** Break down your goals into smaller, manageable tasks. Actionable steps make overwhelming goals feel less daunting. And provide a clear path forward.
   
-  If your goal is to write a book, break it down into daily word count targets or the number of pages you will write each day.
+If your goal is to write a book, break it down into daily word count targets or the number of pages you will write each day.
 
 - **Track Your Progress and Adjust:** Monitor your progress regularly and make adjustments as needed. "The distance between dreams and reality is called discipline." - Unknown.
   
-  Tracking progress keeps you motivated. It allows you to identify and overcome obstacles. Using a habit tracker to monitor daily activities that contribute to your goals.
+Tracking progress keeps you motivated. It allows you to identify and overcome obstacles. Using a habit tracker to monitor daily activities that contribute to your goals.
     
 - **Celebrate Your Wins:** Acknowledge and celebrate your achievements, no matter how small. Give yourself small treats when you accomplish your goals. This gives your brain the dopamine feel and reinforces those behaviors. You'll be more motivate to finish the next task. Celebrating small wins reinforces positive behavior and keeps you motivated.
   
-  Treat yourself to a small reward after completing a major milestone. 
+Treat yourself to a small reward after completing a major milestone. 
   
-  It can be any activity you like to do. Like a 15 minutes video game, 10 minutes walk in the park. 
+It can be any activity you like to do. Like a 15 minutes video game, 10 minutes walk in the park. 
   
-  My personal favorites is a 10 or 15 minutes TedX talk.
+My personal favorites is a 10 or 15 minutes TedX talk.
   
 Changing who you are is difficult. 
 

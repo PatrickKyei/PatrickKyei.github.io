@@ -1,0 +1,95 @@
+:root {
+  --primary-font-family: "Poppins", sans-serif;
+  --secondary-font-family: "Poppins", sans-serif;
+  --heading-weight-strong: 700;
+  --heading-weight-medium: 600;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.title,
+.subtitle,
+.jumbo,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Poppins", sans-serif !important;
+}
+
+body {
+  background-color: #000000;
+}
+
+h1,
+.title.is-1,
+.note-page-section .content h1,
+.jumbo {
+  font-size: 2.5rem;
+  font-weight: var(--heading-weight-strong);
+  line-height: 1.2;
+}
+
+h2,
+.title.is-2,
+.note-page-section .content h2 {
+  font-size: 2rem;
+  font-weight: var(--heading-weight-strong);
+  line-height: 1.25;
+}
+
+h3,
+.title.is-3,
+.note-page-section .content h3 {
+  font-size: 1.5rem;
+  font-weight: var(--heading-weight-medium);
+  line-height: 1.3;
+}
+
+h4,
+.title.is-4,
+.note-page-section .content h4 {
+  font-size: 1.25rem;
+  font-weight: var(--heading-weight-medium);
+  line-height: 1.35;
+}
+
+h5,
+.title.is-5,
+.note-page-section .content h5 {
+  font-size: 1.125rem;
+  font-weight: var(--heading-weight-medium);
+  line-height: 1.4;
+}
+
+h6,
+.title.is-6,
+.note-page-section .content h6 {
+  font-size: 1rem;
+  font-weight: var(--heading-weight-medium);
+  line-height: 1.45;
+}
+
+.has-text-weight-extrabold {
+  font-weight: var(--heading-weight-strong) !important;
+}
+
+@media (max-width: 48rem) {
+  h1,
+  .title.is-1,
+  .note-page-section .content h1,
+  .jumbo {
+    font-size: 2rem;
+  }
+
+  h2,
+  .title.is-2,
+  .note-page-section .content h2 {
+    font-size: 1.75rem;
+  }
+}
