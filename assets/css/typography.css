@@ -115,7 +115,7 @@ h6,
 }
 
 .hero .title.is-1.hero-slogan {
-  font-size: 4rem;
+  font-size: 3.35rem;
   font-weight: 900 !important;
   line-height: 1.1;
 }
@@ -147,11 +147,11 @@ h6,
   }
 
   .hero .title.is-1.hero-slogan {
-    font-size: 6.5rem;
+    font-size: 4.5rem;
   }
 }
 
-@media (max-width: 31rem) {
+@media (max-width: 30rem) {
   .hero .title.is-1.hero-slogan {
     font-size: 4.75rem;
   }
