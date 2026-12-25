@@ -31,7 +31,7 @@ If you stick to the end, you'll walk away equipped with how to extract the lesso
 
 ## Fail Fast. Take Risks Now
 
-> "I would encourage you to take risks now. You don't have any kids, you don't have a family, you don't have a mortgage. As you get older, your obligations increase. And once you have a family, you start taking risks not just for yourself, but for your family as well. It gets much harder to do things that might not work out. So now is the time to do it, before you have those obligations." — _Elon Musk
+> "I would encourage you to take risks now. You don't have any kids, you don't have a family, you don't have a mortgage. As you get older, your obligations increase. And once you have a family, you start taking risks not just for yourself, but for your family as well. It gets much harder to do things that might not work out. So now is the time to do it, before you have those obligations." — Elon Musk
 
 You see, as children, we love to adventure. We love to discover. We love to figure things out. We make mistakes and learn from them. _We touch fire._
   
