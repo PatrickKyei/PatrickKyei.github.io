@@ -162,12 +162,12 @@ h6,
   }
 
   .hero .title.is-1.hero-slogan {
-    font-size: 3.3rem;
+    font-size: 3rem;
   }
 }
 
 @media (max-width: 30rem) {
   .hero .title.is-1.hero-slogan {
-    font-size: 3.3rem;
+    font-size: 3rem;
   }
 }
