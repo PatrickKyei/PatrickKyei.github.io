@@ -808,10 +808,6 @@ blockquote:before {
     display: none;
 }
 
-blockquote {
-    padding: 10px;
-}
-
 summary {
     display: flex;
     align-items: center;
