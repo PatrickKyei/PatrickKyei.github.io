@@ -139,6 +139,18 @@ h6,
   display: block;
 }
 
+#load-more {
+  padding: 0.9rem 2rem;
+  border: 3px solid var(--color-border-light);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+#load-more:hover,
+#load-more:focus-visible {
+  border-color: var(--color-text-link);
+  box-shadow: 0 0 2px var(--color-text-link), 0 0 10px var(--color-text-link);
+}
+
 @media (max-width: 48rem) {
   .letters-title {
     font-size: 2rem;

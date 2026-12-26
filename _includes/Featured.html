@@ -9,7 +9,7 @@
       {%- for p in paid limit:2 -%}
         <div class="feature-product-card">
           <a href="{{ p.url }}">
-            <div class="feature-product-image"><img src="{{ p.image }}" alt="{{ p.alt }}"/></div>
+            <div class="feature-product-image"><img src="{{ p.image }}" alt="{{ p.alt }}" loading="lazy" decoding="async" /></div>
             <div class="feature-product-content">
               <h4 class="feature-product-title">{{ p.title | replace: " - Paid", "" }}</h4>
               <p class="feature-product-desc">{{ p.desc | strip_newlines | truncate: 120 }}</p>

@@ -151,8 +151,8 @@
             {%- assign replaced_content = replaced_content | replace: bracket_link,link_text -%}
         {%- endfor -%}
 
-        {{ replaced_content }}
+        {{ replaced_content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
     {%- else -%}
-        {{content}}
+        {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
     {%- endif -%}
 </div>
