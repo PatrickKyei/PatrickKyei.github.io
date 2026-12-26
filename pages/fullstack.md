@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: Default
 title: Fullstack Writer
 permalink: /fullstack-writer
 ---

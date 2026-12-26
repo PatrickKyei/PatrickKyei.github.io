@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: Default
 title: Self Monetization
 permalink: /monetization
 ---
