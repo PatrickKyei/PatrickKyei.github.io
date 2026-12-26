@@ -655,6 +655,10 @@ ul ul {
     flex: 1 1 auto;
 }
 
+.post-item .card .media:not(:last-child) {
+    margin-bottom: 0.2rem;
+}
+
 /* Clamp excerpt to 3 lines with ellipsis */
 .line-clamp {
     display: -webkit-box;
