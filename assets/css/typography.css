@@ -26,6 +26,76 @@ body {
   background-color: #000000;
 }
 
+.container.fullstack-wide-container {
+  width: 100%;
+  max-width: 90rem;
+}
+
+.container.fullstack-message-container {
+  width: 100%;
+  max-width: 60rem;
+}
+
+.container.fullstack-quote-container {
+  width: 100%;
+  max-width: 52rem;
+}
+
+.container.fullstack-how-it-works-panel {
+  width: 100%;
+  max-width: 60rem;
+  padding: 3rem;
+}
+
+.container.fullstack-pricing-panel {
+  width: 100%;
+  max-width: 60rem;
+  padding: 3rem;
+}
+
+.container.fullstack-curriculum-container {
+  width: 100%;
+  max-width: 52rem;
+}
+
+.fullstack-curriculum-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.fullstack-module-card {
+  height: 100%;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.fullstack-module-card:hover {
+  box-shadow: 0 0.75rem 1.75rem rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+}
+
+.fullstack-module-card .title {
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+.fullstack-module-card p {
+  line-height: 1.55;
+}
+
+.fullstack-story-content {
+  margin-top: 3rem;
+}
+
+.section.fullstack-learning-panel {
+  padding: 3rem;
+  padding-left: 3rem;
+}
+
 .section .content.letters-heading {
   margin-bottom: 8rem;
 }
@@ -152,6 +222,19 @@ h6,
 }
 
 @media (max-width: 48rem) {
+  .container.fullstack-how-it-works-panel {
+    padding: 1.5rem;
+  }
+
+  .container.fullstack-pricing-panel {
+    padding: 1.5rem;
+  }
+
+  .section.fullstack-learning-panel {
+    padding: 1.5rem;
+    padding-left: 1.5rem;
+  }
+
   .letters-title {
     font-size: 2rem;
   }
