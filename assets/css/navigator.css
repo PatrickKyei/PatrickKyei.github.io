@@ -4,7 +4,7 @@
   --navigator-muted: #a4a5b2;
   --navigator-soft: #858694;
   --navigator-line: #30313b;
-  --navigator-paper: #111217;
+  --navigator-paper: #000000;
   --navigator-lavender: #aaa3ff;
   --navigator-lavender-soft: #c1bcff;
   --navigator-accent-ink: #15151c;
@@ -17,15 +17,13 @@
 
 html {
   min-width: 320px;
+  background-color: var(--navigator-paper);
   scroll-behavior: smooth;
 }
 
 body.navigator-site {
   margin: 0;
-  background:
-    radial-gradient(ellipse at 2% 2%, rgba(110, 150, 124, .11), transparent 25rem),
-    radial-gradient(ellipse at 100% 12%, rgba(129, 120, 255, .12), transparent 28rem),
-    var(--navigator-paper);
+  background: var(--navigator-paper);
   color: var(--navigator-ink);
   font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
