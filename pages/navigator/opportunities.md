@@ -1,8 +1,7 @@
 ---
-layout: navigator
-title: Opportunities
+layout: none
+title: Pathfinder opportunities
 permalink: /navigator/opportunities/
-description: A curated directory of places to find work, experience and technology learning.
 ---
 
-{% include navigator/opportunities.html %}
+{% include pathfinder/redirect.html destination="/pathfinder/opportunities/" %}

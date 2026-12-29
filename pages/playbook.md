@@ -55,7 +55,7 @@ permalink: /playbook
     line-height: 1.5;
   }
 
-  .playbook-hero__button {
+  .playbook-hero a.playbook-hero__button {
     display: inline-block;
     padding: 18px 30px;
     background: #d8b653;
@@ -115,7 +115,7 @@ permalink: /playbook
       <p class="playbook-hero__eyebrow">VALUE CREATOR WRITING PLAYBOOK</p>
       <h1 class="playbook-hero__title">Transform Your Writing &amp; Build A Profitable Brand</h1>
       <p class="playbook-hero__description">
-        Most people post randomly online and wonder why nobody buys from them.
+        Most people post randomly online and wonder why nobody listens to them.
         <em>Writing is a tool to build trust at scale.</em> Inside this playbook, you'll learn the foundations of digital writing, what hooks in the reader and keeps people coming for more.
       </p>
       <a href="https://selar.com/beginner-playbook" class="playbook-hero__button">Get The Playbook</a>

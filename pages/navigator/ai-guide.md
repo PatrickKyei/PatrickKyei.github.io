@@ -1,8 +1,7 @@
 ---
-layout: navigator
-title: AI for your path
+layout: none
+title: Pathfinder AI guide
 permalink: /navigator/ai-guide/
-description: Explore how AI can support technology work while learning where human judgment matters.
 ---
 
-{% include navigator/ai-guide.html %}
+{% include pathfinder/redirect.html destination="/pathfinder/ai-guide/" %}

@@ -1,8 +1,7 @@
 ---
-layout: navigator
-title: Get started
+layout: none
+title: Pathfinder assessment
 permalink: /navigator/assessment/
-description: A preview of the guided career assessment coming to Navigator.
 ---
 
-{% include navigator/assessment.html %}
+{% include pathfinder/redirect.html destination="/pathfinder/assessment/" %}

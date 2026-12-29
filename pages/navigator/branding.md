@@ -1,8 +1,7 @@
 ---
-layout: navigator
-title: Personal branding
+layout: none
+title: Pathfinder branding
 permalink: /navigator/branding/
-description: Practical guidance for explaining your skills and showing your work.
 ---
 
-{% include navigator/branding.html %}
+{% include pathfinder/redirect.html destination="/pathfinder/branding/" %}
