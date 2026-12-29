@@ -371,6 +371,426 @@ main {
     font-size: 1em;
 }
 
+.fullstack-course-heading {
+    max-width: 56rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.fullstack-course-heading .title {
+    color: #fff !important;
+    line-height: 1.25;
+    text-shadow: 0 2px 14px rgba(255, 255, 255, 0.22);
+}
+
+.fullstack-course-heading .subtitle {
+    color: #d7d7d7 !important;
+}
+
+.fullstack-course-cta {
+    min-width: 14rem;
+    min-height: 3.25rem;
+    border-radius: 999px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.fullstack-course-cta--primary {
+    border: 1px solid #f2c94c;
+    background: linear-gradient(135deg, #f2c94c 0%, #f6db72 100%) !important;
+    background-color: #f2c94c !important;
+    color: #111 !important;
+    box-shadow: 0 10px 24px rgba(242, 201, 76, 0.28);
+}
+
+.fullstack-course-cta--secondary {
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    background: rgba(255, 255, 255, 0.08) !important;
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #fff !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.fullstack-course-cta:hover,
+.fullstack-course-cta:focus-visible {
+    transform: translateY(-3px);
+    text-decoration: none;
+}
+
+.fullstack-course-cta--primary:hover,
+.fullstack-course-cta--primary:focus-visible {
+    background: linear-gradient(135deg, #f6db72 0%, #f2c94c 100%) !important;
+    background-color: #f6db72 !important;
+    box-shadow: 0 14px 30px rgba(242, 201, 76, 0.38);
+}
+
+.fullstack-course-cta--secondary:hover,
+.fullstack-course-cta--secondary:focus-visible {
+    background: rgba(255, 255, 255, 0.16) !important;
+    background-color: rgba(255, 255, 255, 0.16) !important;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+}
+
+.fullstack-course-cta:active {
+    transform: translateY(-1px);
+}
+
+.fullstack-timeline-badge {
+    display: inline-flex;
+    width: 72px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border-radius: 5px;
+    background: #2bc3a2 !important;
+    background-color: #2bc3a2 !important;
+    color: #fff !important;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.container.fullstack-pricing-panel.fullstack-pricing-panel--custom {
+    width: calc(100% - 24px);
+    max-width: 62.5rem;
+    padding: 3.5rem 3rem;
+    background: #f5f5f5 !important;
+    background-color: #f5f5f5 !important;
+}
+
+.fullstack-pricing-heading {
+    max-width: 56rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.fullstack-pricing-title {
+    color: #111 !important;
+    font-size: clamp(2rem, 4vw, 2.625rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.fullstack-pricing-subtitle {
+    color: #555 !important;
+    font-size: clamp(1.05rem, 2vw, 1.25rem) !important;
+}
+
+.columns .fullstack-pricing-column {
+    flex: 0 0 350px !important;
+    width: 350px !important;
+    max-width: 100%;
+}
+
+.fullstack-pricing-card {
+    border: 1px solid #dedede;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08) !important;
+}
+
+.fullstack-pricing-card__content {
+    padding: 2rem 2.25rem 1.75rem;
+}
+
+.fullstack-pricing-price {
+    color: #111 !important;
+    font-size: 1.75rem !important;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.75rem !important;
+}
+
+.fullstack-pricing-description {
+    color: #555;
+    font-size: 1.125rem;
+    line-height: 1.55;
+}
+
+.fullstack-pricing-cta {
+    min-width: 180px;
+    min-height: 62px;
+    border: none;
+    border-radius: 5px;
+    background: #2bc3a2 !important;
+    background-color: #2bc3a2 !important;
+    color: #fff !important;
+    font-size: 1.25rem;
+    font-weight: 400;
+    transition: background 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.fullstack-pricing-cta:hover,
+.fullstack-pricing-cta:focus-visible {
+    background: #23ad91 !important;
+    background-color: #23ad91 !important;
+    color: #fff !important;
+    box-shadow: 0 8px 18px rgba(43, 195, 162, 0.28);
+    transform: translateY(-2px);
+}
+
+.fullstack-pricing-payment {
+    color: #777 !important;
+    font-size: 0.75rem;
+}
+
+.fullstack-pricing-payment a {
+    color: #555;
+}
+
+.fullstack-payment-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.fullstack-payment-card {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    border-top: 6px solid #f2c94c;
+    border-radius: 5px;
+    background: #fff !important;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+}
+
+.fullstack-payment-card__content {
+    padding: 2.25rem 2.25rem 1.25rem;
+}
+
+.fullstack-payment-eyebrow {
+    color: #d4af37 !important;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.fullstack-payment-price {
+    color: #111 !important;
+    font-size: 3rem !important;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.fullstack-payment-subheadline {
+    color: #3f3f3f;
+    font-size: 1.125rem;
+    line-height: 1.45;
+}
+
+.fullstack-payment-features {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.55;
+}
+
+.fullstack-payment-features p {
+    margin-bottom: 1.1rem;
+}
+
+.fullstack-payment-features strong {
+    color: #111;
+}
+
+.fullstack-payment-footer {
+    border-top: none;
+}
+
+.fullstack-payment-cta {
+    min-height: 70px;
+    background: #e0c183 !important;
+    background-color: #e0c183 !important;
+    color: #fff !important;
+    font-size: 1.125rem;
+    font-weight: 700;
+    transition: background 180ms ease, transform 180ms ease;
+}
+
+.fullstack-payment-cta:hover,
+.fullstack-payment-cta:focus-visible {
+    background: #d3ad65 !important;
+    background-color: #d3ad65 !important;
+    color: #fff !important;
+}
+
+.fullstack-faq-section {
+    background: #f5f5f5 !important;
+    background-color: #f5f5f5 !important;
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+.fullstack-faq-heading {
+    max-width: 56rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.fullstack-faq-title {
+    color: #111 !important;
+    font-size: clamp(2rem, 4vw, 2.625rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.fullstack-faq-subtitle {
+    color: #666 !important;
+    font-size: clamp(1.05rem, 2vw, 1.25rem) !important;
+}
+
+.fullstack-faq-list {
+    width: 100%;
+    max-width: 56rem;
+    margin: 0 auto;
+}
+
+.fullstack-faq-card {
+    padding: 1.75rem 2rem;
+    border: 1px solid #e1e1e1;
+    border-radius: 7px;
+    background: #fff !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08) !important;
+}
+
+.fullstack-faq-card:not(:last-child) {
+    margin-bottom: 1.5rem;
+}
+
+.fullstack-faq-question {
+    color: #111 !important;
+    font-size: 1.35rem !important;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 1.25rem !important;
+}
+
+.fullstack-faq-answer {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.55;
+}
+
+.fullstack-faq-answer a {
+    color: #2b6cb0;
+}
+
+.fullstack-faq-cta--secondary {
+    border-color: #555 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #111 !important;
+    box-shadow: none;
+}
+
+.fullstack-faq-cta--secondary:hover,
+.fullstack-faq-cta--secondary:focus-visible {
+    background: rgba(0, 0, 0, 0.06) !important;
+    background-color: rgba(0, 0, 0, 0.06) !important;
+    color: #111 !important;
+}
+
+.fullstack-final-cta {
+    min-width: 238px;
+    min-height: 61px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #fff !important;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.fullstack-final-cta .icon {
+    width: 1.35em;
+    height: 1.35em;
+    margin-right: 0.35rem;
+    color: #fff;
+}
+
+.fullstack-final-cta .fas.fa-bolt {
+    font-size: 1.35em;
+    line-height: 1;
+}
+
+.fullstack-final-cta:hover,
+.fullstack-final-cta:focus-visible {
+    background: rgba(255, 255, 255, 0.1) !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    box-shadow: 0 8px 22px rgba(255, 255, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+.fullstack-final-cta:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .container.fullstack-pricing-panel.fullstack-pricing-panel--custom {
+        width: calc(100% - 24px);
+        padding: 2.5rem 1.25rem;
+    }
+
+    .columns .fullstack-pricing-column {
+        flex-basis: 100% !important;
+        width: 100% !important;
+    }
+
+    .fullstack-pricing-card__content {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .fullstack-payment-card__content {
+        padding: 1.75rem 1.25rem 1rem;
+    }
+
+    .fullstack-payment-price {
+        font-size: 2.5rem !important;
+    }
+
+    .fullstack-payment-features {
+        font-size: 1rem;
+    }
+
+    .fullstack-faq-section {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .fullstack-faq-card {
+        padding: 1.25rem;
+    }
+
+    .fullstack-faq-question {
+        font-size: 1.15rem !important;
+    }
+
+    .fullstack-faq-answer {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .fullstack-faq-list {
+        width: 100%;
+        max-width: none;
+    }
+
+    .fullstack-faq-card {
+        width: calc(100% - 24px) !important;
+        max-width: none !important;
+        margin-right: auto !important;
+        margin-left: auto !important;
+        border-left: 1px solid #e1e1e1 !important;
+        border-right: 1px solid #e1e1e1 !important;
+    }
+}
+
 .button.hero-cta .icon {
     margin-right: 0.8rem;
 }
