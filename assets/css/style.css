@@ -740,6 +740,12 @@ main {
     overflow: hidden;
 }
 
+.fullstack-writer-pricing-card {
+    width: calc(100% - 1.5rem) !important;
+    max-width: 420px !important;
+    margin: 0 auto !important;
+}
+
 .fullstack-payment-card__content {
     padding: 2.25rem 2.25rem 1.25rem;
 }
