@@ -222,6 +222,10 @@ h6,
 }
 
 @media (max-width: 48rem) {
+  .fullstack-curriculum-grid {
+    grid-template-columns: 1fr;
+  }
+
   .container.fullstack-how-it-works-panel {
     padding: 1.5rem;
   }

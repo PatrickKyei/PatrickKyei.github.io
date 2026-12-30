@@ -332,6 +332,177 @@ main {
     transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease;
 }
 
+.monetization-hero-cta {
+    min-width: 150px;
+    min-height: 44px;
+    padding: 0 1.75rem !important;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.monetization-hero-buttons {
+    gap: 0.75rem;
+}
+
+.monetization-hero-buttons .monetization-hero-cta {
+    margin-bottom: 0;
+}
+
+.monetization-inside-card strong {
+    color: #0a0a0a !important;
+    font-weight: 700 !important;
+}
+
+.monetization-future-card strong {
+    color: #0a0a0a !important;
+    font-weight: 700 !important;
+}
+
+.monetization-hero-cta--primary {
+    border: 1px solid #39c1a4;
+    background: #39c1a4 !important;
+    background-color: #39c1a4 !important;
+    color: #fff !important;
+    box-shadow: 0 5px 12px rgba(57, 193, 164, 0.22);
+}
+
+.monetization-hero-cta--primary {
+    min-width: 180px;
+}
+
+.monetization-hero-cta--secondary {
+    border: 1px solid #ddd;
+    background: #fff !important;
+    background-color: #fff !important;
+    color: #111 !important;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.monetization-hero-cta--primary:hover,
+.monetization-hero-cta--primary:focus-visible {
+    background: #2fb092 !important;
+    background-color: #2fb092 !important;
+    color: #fff !important;
+    box-shadow: 0 8px 18px rgba(57, 193, 164, 0.32);
+    transform: translateY(-2px);
+}
+
+.monetization-hero-cta--secondary:hover,
+.monetization-hero-cta--secondary:focus-visible {
+    background: #f5f5f5 !important;
+    background-color: #f5f5f5 !important;
+    color: #111 !important;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+    transform: translateY(-2px);
+}
+
+.monetization-hero-cta:active {
+    transform: translateY(0);
+}
+
+.monetization-invest-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .65rem;
+    min-height: 3.25rem;
+    padding: .85rem 1.5rem;
+    border: 1px solid rgba(255, 255, 255, .42);
+    border-radius: 4px;
+    background-color: #e0c183 !important;
+    background-image: linear-gradient(135deg, #f0d49a 0%, #d7aa58 100%) !important;
+    box-shadow: 0 10px 24px rgba(215, 170, 88, .24);
+    color: #111 !important;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.monetization-invest-cta > span {
+    color: #111 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.monetization-invest-cta .icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+}
+
+.monetization-invest-cta__arrow {
+    font-size: 1.25rem;
+    line-height: 1;
+    transition: transform 180ms ease;
+}
+
+.monetization-invest-cta:hover,
+.monetization-invest-cta:focus-visible {
+    color: #111 !important;
+    filter: brightness(1.04);
+    box-shadow: 0 14px 30px rgba(215, 170, 88, .34);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.monetization-invest-cta:hover .monetization-invest-cta__arrow,
+.monetization-invest-cta:focus-visible .monetization-invest-cta__arrow {
+    transform: translateX(3px);
+}
+
+.monetization-invest-cta:focus-visible {
+    outline: 3px solid rgba(224, 193, 131, .55);
+    outline-offset: 3px;
+}
+
+.monetization-invest-cta:active {
+    box-shadow: 0 7px 18px rgba(215, 170, 88, .22);
+    transform: translateY(0);
+}
+
+.monetization-rich-section {
+    padding-top: 4rem !important;
+}
+
+@media (max-width: 768px) {
+    .monetization-page .section {
+        padding-left: .75rem !important;
+        padding-right: .75rem !important;
+    }
+
+    .monetization-page .hero-body {
+        padding-left: .75rem !important;
+        padding-right: .75rem !important;
+    }
+
+    .monetization-page .section.column.is-8.is-offset-2 {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .monetization-page .section.column.is-8.is-offset-2 > .container {
+        width: 100% !important;
+        max-width: none !important;
+    }
+
+    .monetization-page .section.column.is-8.is-offset-2 .card {
+        width: calc(100% - 1.5rem) !important;
+        margin-left: .75rem !important;
+        margin-right: .75rem !important;
+    }
+}
+
 .fullstack-writer-hero .fullstack-writer-hero__cta {
     display: inline-flex;
     align-items: center;
@@ -377,6 +548,14 @@ main {
     margin-left: auto;
 }
 
+.fullstack-register-today {
+    display: flex !important;
+    width: 100% !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    justify-content: center !important;
+}
+
 .fullstack-course-heading .title {
     color: #fff !important;
     line-height: 1.25;
@@ -385,6 +564,11 @@ main {
 
 .fullstack-course-heading .subtitle {
     color: #d7d7d7 !important;
+}
+
+.fullstack-numbered-heading {
+    color: #111 !important;
+    font-weight: 700 !important;
 }
 
 .fullstack-course-cta {
@@ -546,13 +730,13 @@ main {
 }
 
 .fullstack-payment-card {
-    width: 100%;
-    max-width: 480px;
+    width: calc(100% - 1.5rem) !important;
+    max-width: 420px !important;
     margin: 0 auto;
-    border-top: 6px solid #f2c94c;
-    border-radius: 5px;
+    border-top: 5px solid #f2c94c;
+    border-radius: 14px;
     background: #fff !important;
-    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
     overflow: hidden;
 }
 
@@ -595,16 +779,20 @@ main {
 
 .fullstack-payment-footer {
     border-top: none;
+    padding: 1rem 1.25rem 1.25rem;
+    background: #fff;
 }
 
 .fullstack-payment-cta {
-    min-height: 70px;
+    min-height: 56px;
+    border-radius: 4px;
     background: #e0c183 !important;
     background-color: #e0c183 !important;
     color: #fff !important;
     font-size: 1.125rem;
     font-weight: 700;
-    transition: background 180ms ease, transform 180ms ease;
+    box-shadow: 0 8px 20px rgba(215, 170, 88, .22);
+    transition: background 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
 .fullstack-payment-cta:hover,
@@ -612,6 +800,17 @@ main {
     background: #d3ad65 !important;
     background-color: #d3ad65 !important;
     color: #fff !important;
+    box-shadow: 0 12px 26px rgba(215, 170, 88, .30);
+    transform: translateY(-2px);
+}
+
+.monetization-payment-price {
+    font-size: clamp(2.25rem, 7vw, 3rem) !important;
+    white-space: nowrap;
+}
+
+.monetization-payment-intro {
+    margin-top: -1.25rem;
 }
 
 .fullstack-faq-section {
@@ -755,6 +954,10 @@ main {
 
     .fullstack-payment-features {
         font-size: 1rem;
+    }
+
+    .monetization-payment-price {
+        font-size: 2.25rem !important;
     }
 
     .fullstack-faq-section {

@@ -33,7 +33,7 @@
 
 </head>
 
-<body class="has-navbar-fixed-top">
+<body class="has-navbar-fixed-top{% if page.permalink == '/monetization' %} monetization-page{% endif %}">
     {{ content }}
 
     <!-- PWA Install Prompt -->
