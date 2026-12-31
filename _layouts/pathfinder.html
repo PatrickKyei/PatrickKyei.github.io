@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/pathfinder.css' | relative_url }}">
 </head>
-<body class="pathfinder-site">
+<body class="pathfinder-site{% if page.url == '/pathfinder/assessment/' %} pathfinder-assessment-page{% endif %}">
   {% include pathfinder/header.html %}
   <main id="main-content">
     {{ content }}

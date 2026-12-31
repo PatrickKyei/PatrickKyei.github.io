@@ -2,7 +2,7 @@
 layout: pathfinder
 title: Get started
 permalink: /pathfinder/assessment/
-description: A preview of the guided career assessment coming to Pathfinder.
+description: A guided career assessment that connects your motivation, skills and priorities to a technology career path.
 ---
 
 {% include pathfinder/assessment.html %}

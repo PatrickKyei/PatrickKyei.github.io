@@ -11,6 +11,216 @@
   --pathfinder-width: 1180px;
 }
 
+.pathfinder-assessment-page .pathfinder-result-honest,
+.pathfinder-assessment-page .pathfinder-result-specialization-card,
+.pathfinder-assessment-page .pathfinder-result-grid article,
+.pathfinder-assessment-page .pathfinder-result-feature,
+.pathfinder-assessment-page .pathfinder-result-roadmap article,
+.pathfinder-assessment-page .pathfinder-result-curriculum article,
+.pathfinder-assessment-page .pathfinder-result-module,
+.pathfinder-assessment-page .pathfinder-result-learning {
+  border: 1px solid #343640 !important;
+  border-radius: 22px !important;
+  background: #15161d !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .18) !important;
+  color: #fff !important;
+}
+
+.pathfinder-assessment-page .pathfinder-result-section,
+.pathfinder-assessment-page .pathfinder-result-section p,
+.pathfinder-assessment-page .pathfinder-result-section h2,
+.pathfinder-assessment-page .pathfinder-result-section strong,
+.pathfinder-assessment-page .pathfinder-result-grid article p,
+.pathfinder-assessment-page .pathfinder-result-grid article h2,
+.pathfinder-assessment-page .pathfinder-result-feature p,
+.pathfinder-assessment-page .pathfinder-result-feature h2,
+.pathfinder-assessment-page .pathfinder-result-roadmap article p,
+.pathfinder-assessment-page .pathfinder-result-roadmap article h2,
+.pathfinder-assessment-page .pathfinder-result-curriculum article p,
+.pathfinder-assessment-page .pathfinder-result-curriculum article h2,
+.pathfinder-assessment-page .pathfinder-result-module,
+.pathfinder-assessment-page .pathfinder-result-module summary,
+.pathfinder-assessment-page .pathfinder-result-module strong,
+.pathfinder-assessment-page .pathfinder-result-module ul,
+.pathfinder-assessment-page .pathfinder-result-task,
+.pathfinder-assessment-page .pathfinder-result-complete {
+  color: #fff !important;
+}
+
+.pathfinder-assessment-page .pathfinder-result-section .pathfinder-eyebrow,
+.pathfinder-assessment-page .pathfinder-result-grid article .pathfinder-eyebrow,
+.pathfinder-assessment-page .pathfinder-result-honest dt,
+.pathfinder-assessment-page .pathfinder-result-module__label,
+.pathfinder-assessment-page .pathfinder-result-readiness,
+.pathfinder-assessment-page .pathfinder-result-learning small,
+.pathfinder-assessment-page .pathfinder-result-roadmap__head small {
+  color: #b9b4ff !important;
+}
+
+.pathfinder-assessment-page .pathfinder-result-honest dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 22px 0 0;
+}
+
+.pathfinder-assessment-page .pathfinder-result-honest dl div {
+  padding: 18px 20px;
+  border-top: 1px solid #343640;
+}
+
+.pathfinder-assessment-page .pathfinder-result-honest dl div:nth-child(odd) {
+  border-right: 1px solid #343640;
+}
+
+.pathfinder-assessment-page .pathfinder-result-honest dt {
+  margin-bottom: 8px;
+  font-size: 10px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.pathfinder-assessment-page .pathfinder-result-honest dd {
+  margin: 0;
+  color: #fff !important;
+  line-height: 1.65;
+}
+
+.pathfinder-assessment-page .pathfinder-result-readiness,
+.pathfinder-assessment-page .pathfinder-result-roadmap-progress,
+.pathfinder-assessment-page .pathfinder-result-curriculum-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  font-size: 10px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.pathfinder-assessment-page .pathfinder-result-progress {
+  height: 8px;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #343640;
+}
+
+.pathfinder-assessment-page .pathfinder-result-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #827aff, #b9b4ff);
+}
+
+.pathfinder-assessment-page .pathfinder-result-roadmap-progress strong,
+.pathfinder-assessment-page .pathfinder-result-curriculum-progress strong {
+  color: #fff !important;
+  font-size: 26px;
+}
+
+.pathfinder-assessment-page .pathfinder-result-task,
+.pathfinder-assessment-page .pathfinder-result-complete {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.pathfinder-assessment-page .pathfinder-result-task input,
+.pathfinder-assessment-page .pathfinder-result-complete input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #827aff;
+}
+
+.pathfinder-assessment-page .pathfinder-result-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pathfinder-assessment-page .pathfinder-result-links a {
+  padding: 7px 10px;
+  border: 1px solid #474952;
+  border-radius: 999px;
+  color: #c1bcff !important;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module summary {
+  display: grid;
+  grid-template-columns: 38px 1fr 20px;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module summary::-webkit-details-marker {
+  display: none;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module summary > span {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-content: center;
+  border-radius: 50%;
+  background: #efedff;
+  color: #15151c !important;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module summary i {
+  color: #b9b4ff;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module[open] summary i {
+  transform: rotate(45deg);
+}
+
+.pathfinder-assessment-page .pathfinder-result-module > div {
+  padding: 0 18px 20px 68px;
+}
+
+.pathfinder-assessment-page .pathfinder-result-module ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.pathfinder-assessment-page .pathfinder-result-project {
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #22232b;
+  color: #fff !important;
+}
+
+@media (max-width: 760px) {
+  .pathfinder-assessment-page .pathfinder-result-honest dl,
+  .pathfinder-assessment-page .pathfinder-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dl div:nth-child(odd) {
+    border-right: 0;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module > div {
+    padding-left: 18px;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -785,7 +995,417 @@ body.pathfinder-site {
   .pathfinder-header {
     padding: 16px 18px 0;
   }
+}
 
+  .pathfinder-assessment-app {
+    width: min(calc(100% - 56px), 930px);
+    margin: 0 auto;
+    padding: 42px 0 80px;
+  }
+
+  .pathfinder-assessment-app__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+  }
+
+  .pathfinder-assessment-app__exit {
+    border: 0;
+    background: transparent;
+    color: var(--pathfinder-muted);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .pathfinder-assessment-app__exit:hover,
+  .pathfinder-assessment-app__exit:focus-visible {
+    color: var(--pathfinder-ink);
+  }
+
+  .pathfinder-assessment-app__shell {
+    max-width: 710px;
+    margin: 0 auto;
+  }
+
+  .pathfinder-assessment-app__progress {
+    margin-bottom: 38px;
+  }
+
+  .pathfinder-assessment-app__progress > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    color: var(--pathfinder-muted);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-app__track {
+    height: 7px;
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #292b35;
+  }
+
+  .pathfinder-assessment-app__track span {
+    display: block;
+    width: 7%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #827aff, #b7b2ff);
+    transition: width .25s ease;
+  }
+
+  .pathfinder-assessment-question {
+    min-height: 410px;
+  }
+
+  .pathfinder-assessment-question h1 {
+    max-width: 690px;
+    margin: 12px 0 0;
+    color: var(--pathfinder-ink);
+    font-size: clamp(32px, 4.5vw, 52px);
+    font-weight: 740;
+    letter-spacing: -.06em;
+    line-height: 1.08;
+  }
+
+  .pathfinder-assessment-question__help,
+  .pathfinder-assessment-question__hint {
+    color: var(--pathfinder-muted);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .pathfinder-assessment-question__hint {
+    margin: 22px 0 16px;
+    color: var(--pathfinder-lavender-soft);
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-options {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .pathfinder-assessment-option {
+    display: flex;
+    width: 100%;
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border: 1px solid #3a3b45;
+    border-radius: 14px;
+    background: #15161d;
+    color: var(--pathfinder-ink);
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color .18s ease, background .18s ease, transform .18s ease;
+  }
+
+  .pathfinder-assessment-option:hover,
+  .pathfinder-assessment-option:focus-visible {
+    border-color: #8178ff;
+    background: #1d1e27;
+    transform: translateY(-1px);
+  }
+
+  .pathfinder-assessment-option.is-selected {
+    border-color: #b9b4ff;
+    background: #efedff;
+    color: #15151c;
+    box-shadow: 0 0 0 2px rgba(170,163,255,.16);
+  }
+
+  .pathfinder-assessment-option b {
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: #15151c;
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-options--rank {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pathfinder-assessment-options--single {
+    grid-template-columns: 1fr;
+  }
+
+  .pathfinder-assessment-slider {
+    margin-top: 42px;
+    padding: 28px;
+    border: 1px solid #3a3b45;
+    border-radius: 18px;
+    background: #15161d;
+  }
+
+  .pathfinder-assessment-slider output {
+    display: block;
+    margin-bottom: 20px;
+    color: #b9b4ff;
+    font-size: 48px;
+    font-weight: 740;
+    text-align: center;
+  }
+
+  .pathfinder-assessment-slider input {
+    width: 100%;
+    accent-color: #827aff;
+  }
+
+  .pathfinder-assessment-slider > div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: var(--pathfinder-muted);
+    font-size: 11px;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-app__actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 30px;
+  }
+
+  .pathfinder-assessment-app__back,
+  .pathfinder-assessment-app__next {
+    min-height: 54px;
+    padding: 0 24px;
+    border-radius: 13px;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 650;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .pathfinder-assessment-app__back {
+    border: 1px solid #3a3b45;
+    background: transparent;
+    color: var(--pathfinder-muted);
+  }
+
+  .pathfinder-assessment-app__next {
+    border: 1px solid #efedff;
+    background: #efedff;
+    color: #15151c;
+  }
+
+  .pathfinder-assessment-app__next:disabled {
+    border-color: #343640;
+    background: #343640;
+    color: #777986;
+    cursor: not-allowed;
+  }
+
+  .pathfinder-result-page {
+    width: min(calc(100% - 56px), 930px);
+    margin: 0 auto;
+    padding: 42px 0 80px;
+  }
+
+  .pathfinder-result-hero {
+    display: grid;
+    grid-template-columns: 1fr 210px;
+    gap: 36px;
+    align-items: center;
+    padding: 34px;
+    border: 1px solid #343640;
+    border-radius: 24px;
+    background: #15161d;
+  }
+
+  .pathfinder-result-hero h1 {
+    margin: 10px 0 0;
+    color: var(--pathfinder-ink);
+    font-size: clamp(36px, 5vw, 58px);
+    letter-spacing: -.06em;
+    line-height: 1.05;
+  }
+
+  .pathfinder-result-specialization {
+    color: #b9b4ff !important;
+    font-weight: 650;
+  }
+
+  .pathfinder-result-score {
+    display: grid;
+    width: 180px;
+    height: 180px;
+    place-content: center;
+    justify-self: end;
+    border: 10px solid #3a3b45;
+    border-top-color: #827aff;
+    border-right-color: #827aff;
+    border-radius: 50%;
+    text-align: center;
+  }
+
+  .pathfinder-result-score strong {
+    color: #fff;
+    font-size: 42px;
+  }
+
+  .pathfinder-result-score span {
+    color: #d9a0bd;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .pathfinder-result-actions button,
+  .pathfinder-result-tabs button {
+    min-height: 42px;
+    padding: 0 16px;
+    border: 1px solid #3a3b45;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--pathfinder-muted);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .pathfinder-result-actions button:hover,
+  .pathfinder-result-actions button:focus-visible,
+  .pathfinder-result-tabs button.is-active {
+    border-color: #efedff;
+    background: #efedff;
+    color: #15151c;
+  }
+
+  .pathfinder-result-tabs {
+    display: flex;
+    gap: 8px;
+    margin: 28px 0 18px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .pathfinder-result-content {
+    padding: 30px;
+    border: 1px solid #343640;
+    border-radius: 22px;
+    background: #f8f8fb;
+    color: #15151c;
+  }
+
+  .pathfinder-result-content h2 {
+    margin: 10px 0;
+    color: #15151c;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  .pathfinder-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .pathfinder-result-grid article,
+  .pathfinder-result-feature,
+  .pathfinder-result-roadmap article,
+  .pathfinder-result-curriculum article {
+    padding: 22px;
+    border: 1px solid #dedee5;
+    border-radius: 16px;
+    background: #fff;
+  }
+
+  .pathfinder-result-roadmap,
+  .pathfinder-result-curriculum {
+    display: grid;
+    gap: 12px;
+  }
+
+  .pathfinder-result-roadmap article,
+  .pathfinder-result-curriculum article {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .pathfinder-result-roadmap article > span,
+  .pathfinder-result-curriculum article > span {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-content: center;
+    border-radius: 50%;
+    background: #15151c;
+    color: #fff;
+    font-size: 12px;
+  }
+
+  .pathfinder-result-roadmap h2,
+  .pathfinder-result-curriculum h2 {
+    margin: 0;
+  }
+
+  @media (max-width: 760px) {
+    .pathfinder-assessment-app,
+    .pathfinder-result-page {
+      width: calc(100% - 28px);
+      padding-top: 24px;
+    }
+
+    .pathfinder-assessment-options--rank,
+    .pathfinder-result-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .pathfinder-assessment-question {
+      min-height: 0;
+    }
+
+    .pathfinder-result-hero {
+      grid-template-columns: 1fr;
+      padding: 24px;
+    }
+
+    .pathfinder-result-score {
+      width: 150px;
+      height: 150px;
+      justify-self: start;
+    }
+
+    .pathfinder-result-content {
+      padding: 18px;
+    }
+  }
+
+@media (max-width: 760px) {
   .pathfinder-header__inner {
     align-items: flex-start;
     flex-direction: column;
@@ -941,4 +1561,580 @@ body.pathfinder-site {
     transition-duration: .01ms !important;
     animation: none !important;
   }
+}
+}
+
+.pathfinder-assessment-page {
+    background: #fbfbfd;
+    color: #111;
+  }
+
+  body.pathfinder-site.pathfinder-assessment-page {
+    background: #fbfbfd;
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-header {
+    padding-bottom: 18px;
+    background: #fbfbfd;
+  }
+
+  .pathfinder-assessment-page .pathfinder-header__inner {
+    width: min(100%, 930px);
+  }
+
+  .pathfinder-assessment-page .pathfinder-brand {
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-nav {
+    display: none;
+  }
+
+  .pathfinder-assessment-page .pathfinder-footer {
+    display: none;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app {
+    width: 100%;
+    max-width: none;
+    min-height: calc(100vh - 82px);
+    margin: 0;
+    padding: 28px 28px 80px;
+    background: #fbfbfd;
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__top {
+    width: min(100%, 930px);
+    margin: 0 auto 32px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-back-link {
+    color: #71717a;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__exit {
+    color: #71717a;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: .08em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__shell {
+    width: min(100%, 710px);
+    max-width: 710px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__progress {
+    margin-bottom: 42px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__progress > div:first-child {
+    color: #71717a;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: .12em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__track {
+    height: 6px;
+    background: #e3e3e7;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__track span {
+    background: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-question {
+    min-height: 390px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-question h1 {
+    color: #111;
+    font-size: clamp(34px, 4vw, 50px);
+    letter-spacing: -.055em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-question__help,
+  .pathfinder-assessment-page .pathfinder-assessment-question__hint {
+    color: #71717a;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-question__hint {
+    color: #71717a;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    letter-spacing: .09em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-options {
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-option {
+    min-height: 62px;
+    padding: 15px 18px;
+    border: 1px solid #dedee3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+    color: #111;
+    font-size: 15px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-option:hover,
+  .pathfinder-assessment-page .pathfinder-assessment-option:focus-visible {
+    border-color: #111;
+    background: #fff;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, .07);
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-option.is-selected {
+    border: 2px solid #111;
+    background: #f5f5f7;
+    box-shadow: none;
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-option b {
+    background: #111;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-slider {
+    border: 1px solid #dedee3;
+    background: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-slider output {
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-slider input {
+    accent-color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-slider > div {
+    color: #71717a;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__actions {
+    margin-top: 34px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__back,
+  .pathfinder-assessment-page .pathfinder-assessment-app__next {
+    min-height: 54px;
+    border-radius: 13px;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: .06em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__back {
+    border: 1px solid #dedee3;
+    background: #fff;
+    color: #71717a;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__next {
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-assessment-app__next:disabled {
+    border-color: #d8d8dc;
+    background: #d8d8dc;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-page {
+    width: min(100%, 930px);
+    margin: 0 auto;
+    padding: 28px 28px 80px;
+    background: #fbfbfd;
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-hero {
+    border-color: #dedee3;
+    background: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-hero h1,
+  .pathfinder-assessment-page .pathfinder-result-content h2 {
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-score {
+    border-color: #e2e2e6;
+    border-top-color: #111;
+    border-right-color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-score strong {
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-tabs button {
+    border-color: #dedee3;
+    background: #fff;
+    color: #71717a;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-tabs button.is-active,
+  .pathfinder-assessment-page .pathfinder-result-actions button:hover,
+  .pathfinder-assessment-page .pathfinder-result-actions button:focus-visible {
+    border-color: #111;
+    background: #111;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-content {
+    border-color: #dedee3;
+    background: #f4f4f6;
+    color: #111;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-grid article,
+  .pathfinder-assessment-page .pathfinder-result-feature,
+  .pathfinder-assessment-page .pathfinder-result-roadmap article,
+  .pathfinder-assessment-page .pathfinder-result-curriculum article {
+    border: 1px solid #343640;
+    border-radius: 22px;
+    background: #15161d;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .18);
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-section {
+    margin-top: 22px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-section > .pathfinder-eyebrow {
+    margin-bottom: 14px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-section h2 {
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-section,
+  .pathfinder-assessment-page .pathfinder-result-section p,
+  .pathfinder-assessment-page .pathfinder-result-section h2,
+  .pathfinder-assessment-page .pathfinder-result-section strong,
+  .pathfinder-assessment-page .pathfinder-result-grid article,
+  .pathfinder-assessment-page .pathfinder-result-grid article p,
+  .pathfinder-assessment-page .pathfinder-result-grid article h2,
+  .pathfinder-assessment-page .pathfinder-result-feature p,
+  .pathfinder-assessment-page .pathfinder-result-feature h2,
+  .pathfinder-assessment-page .pathfinder-result-roadmap article p,
+  .pathfinder-assessment-page .pathfinder-result-roadmap article h2,
+  .pathfinder-assessment-page .pathfinder-result-curriculum article p,
+  .pathfinder-assessment-page .pathfinder-result-curriculum article h2 {
+    color: #fff !important;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-section .pathfinder-eyebrow,
+  .pathfinder-assessment-page .pathfinder-result-grid article .pathfinder-eyebrow,
+  .pathfinder-assessment-page .pathfinder-result-roadmap article .pathfinder-eyebrow,
+  .pathfinder-assessment-page .pathfinder-result-curriculum article .pathfinder-eyebrow {
+    color: #b9b4ff !important;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-specialization-card {
+    margin-top: 28px;
+    padding: 30px;
+    border: 1px solid #343640;
+    border-radius: 22px;
+    background: #15161d;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .18);
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest {
+    padding: 30px;
+    border: 1px solid #343640;
+    border-radius: 22px;
+    background: #15161d;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .18);
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    margin: 22px 0 0;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dl div {
+    padding: 18px 20px;
+    border-top: 1px solid #343640;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dl div:nth-child(odd) {
+    border-right: 1px solid #343640;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dt {
+    margin-bottom: 8px;
+    color: #b9b4ff;
+    font-size: 10px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-honest dd {
+    margin: 0;
+    color: #fff;
+    line-height: 1.65;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-readiness {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 22px;
+    color: #b9b4ff;
+    font-size: 10px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-readiness strong {
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    letter-spacing: .04em;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-progress {
+    height: 8px;
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #343640;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-progress span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #827aff, #b9b4ff);
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-learning {
+    margin-top: 22px;
+    padding: 22px;
+    border: 1px solid #343640;
+    border-radius: 18px;
+    background: #15161d;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-learning small {
+    color: #b9b4ff;
+    font-size: 10px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-learning h2 {
+    margin: 8px 0;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap-progress,
+  .pathfinder-assessment-page .pathfinder-result-curriculum-progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 18px 0;
+    color: #b9b4ff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap-progress strong,
+  .pathfinder-assessment-page .pathfinder-result-curriculum-progress strong {
+    color: #fff;
+    font-size: 26px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap__head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap__head > span,
+  .pathfinder-assessment-page .pathfinder-result-curriculum article > span,
+  .pathfinder-assessment-page .pathfinder-result-module summary > span {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-content: center;
+    border-radius: 50%;
+    background: #efedff;
+    color: #15151c;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap__head small {
+    color: #858694;
+    font-size: 9px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-roadmap__head h2 {
+    margin: 3px 0 0;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-task,
+  .pathfinder-assessment-page .pathfinder-result-complete {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 12px;
+    color: #fff;
+    line-height: 1.55;
+    cursor: pointer;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-task input,
+  .pathfinder-assessment-page .pathfinder-result-complete input {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: #827aff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-links a {
+    padding: 7px 10px;
+    border: 1px solid #474952;
+    border-radius: 999px;
+    color: #c1bcff !important;
+    font-size: 11px;
+    text-decoration: none;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module {
+    margin-top: 12px;
+    overflow: hidden;
+    border: 1px solid #343640;
+    border-radius: 18px;
+    background: #15161d;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module summary {
+    display: grid;
+    grid-template-columns: 38px 1fr 20px;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    color: #fff;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module summary i {
+    color: #b9b4ff;
+    font-style: normal;
+    font-size: 20px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module[open] summary i {
+    transform: rotate(45deg);
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module > div {
+    padding: 0 18px 20px 68px;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module__label {
+    margin-top: 18px;
+    color: #b9b4ff;
+    font-size: 10px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-module ul {
+    margin: 10px 0 0;
+    padding-left: 18px;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-project {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #22232b;
+    color: #fff;
+  }
+
+  .pathfinder-assessment-page .pathfinder-result-grid {
+    margin-top: 14px;
+  }
+
+  @media (max-width: 760px) {
+    .pathfinder-assessment-page .pathfinder-header {
+      padding: 16px 18px 14px;
+    }
+
+    .pathfinder-assessment-page .pathfinder-assessment-app {
+      min-height: calc(100vh - 76px);
+      padding: 22px 18px 60px;
+    }
+
+    .pathfinder-assessment-page .pathfinder-assessment-app__top {
+      margin-bottom: 26px;
+    }
+
+    .pathfinder-assessment-page .pathfinder-assessment-question h1 {
+      font-size: 34px;
+    }
+
+    .pathfinder-assessment-page .pathfinder-assessment-options--rank {
+      grid-template-columns: 1fr;
+    }
+
+    .pathfinder-assessment-page .pathfinder-result-page {
+      padding: 22px 18px 60px;
+    }
+
+  @media print {
+    .pathfinder-header,
+    .pathfinder-footer,
+    .pathfinder-result-actions,
+    .pathfinder-assessment-app__top {
+      display: none !important;
+    }
+
+    .pathfinder-assessment-page .pathfinder-result-page {
+      width: 100%;
+      max-width: none;
+      padding: 0;
+    }
+
+    .pathfinder-assessment-page .pathfinder-result-section,
+    .pathfinder-assessment-page .pathfinder-result-hero {
+      break-inside: avoid;
+    }
 }
