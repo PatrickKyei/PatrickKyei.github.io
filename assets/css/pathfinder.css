@@ -129,6 +129,32 @@
   cursor: pointer;
 }
 
+.pathfinder-assessment-page .pathfinder-result-complete {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid #474952;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.pathfinder-assessment-page .pathfinder-result-complete:hover,
+.pathfinder-assessment-page .pathfinder-result-complete:focus-visible {
+  border-color: #b9b4ff;
+  color: #b9b4ff !important;
+}
+
+.pathfinder-assessment-page .pathfinder-result-complete.is-complete {
+  border-color: #efedff;
+  background: #efedff;
+  color: #15151c !important;
+}
+
 .pathfinder-assessment-page .pathfinder-result-task input,
 .pathfinder-assessment-page .pathfinder-result-complete input {
   width: 18px;

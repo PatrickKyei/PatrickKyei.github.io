@@ -267,7 +267,8 @@
       var learn=(i===0?c.build:c.build.concat(['practice','documentation'])).slice(0,4);
       var resource=resources[i%resources.length];
       var project=i===0?'Solve 20–30 small exercises, then build a tiny working project.':'Create a small project that demonstrates '+x.toLowerCase()+'.';
-      return '<details class="pathfinder-result-module" '+(i===0?'open':'')+'><summary><span>'+('0'+(i+1))+'</span><strong>'+esc(x)+'</strong><i>+</i></summary><div><p>'+esc('Build a practical foundation in '+x.toLowerCase()+'.')+'</p><p class="pathfinder-result-module__label">What you will learn</p><ul>'+learn.map(function(v){return '<li>'+esc(v)+'</li>';}).join('')+'</ul><div class="pathfinder-result-links"><a href="'+resource[1]+'" target="_blank" rel="noopener noreferrer">'+esc(resource[0])+' ↗</a></div><p class="pathfinder-result-project">Project: '+esc(project)+'</p><label class="pathfinder-result-complete"><input type="checkbox" data-curriculum-task="'+i+'" '+(savedProgress.curriculum&&savedProgress.curriculum.indexOf(i)>=0?'checked':'')+'> Mark complete</label></div></details>';
+      var completed=savedProgress.curriculum&&savedProgress.curriculum.indexOf(i)>=0;
+      return '<details class="pathfinder-result-module" '+(i===0?'open':'')+'><summary><span>'+('0'+(i+1))+'</span><strong>'+esc(x)+'</strong><i>+</i></summary><div><p>'+esc('Build a practical foundation in '+x.toLowerCase()+'.')+'</p><p class="pathfinder-result-module__label">What you will learn</p><ul>'+learn.map(function(v){return '<li>'+esc(v)+'</li>';}).join('')+'</ul><div class="pathfinder-result-links"><a href="'+resource[1]+'" target="_blank" rel="noopener noreferrer">'+esc(resource[0])+' ↗</a></div><p class="pathfinder-result-project">Project: '+esc(project)+'</p><button type="button" class="pathfinder-result-complete'+(completed?' is-complete':'')+'" data-curriculum-task="'+i+'" aria-pressed="'+completed+'">'+(completed?'Completed ✓':'Mark complete')+'</button></div></details>';
     }).join('');
     var readiness=Math.max(3,Math.min(12,Math.round((answers.computerSkill||5)*.7+(answers.hasLaptop?2:0)+((answers.toolsUsed||[]).length?2:0)+c.have.length)));
     var coreMax=c.category==='Technical'?12:9;
@@ -292,7 +293,7 @@
     resultEl.innerHTML=html;
     updateProgressDisplays(savedProgress);
     resultEl.querySelectorAll('[data-roadmap-task]').forEach(function(input){input.addEventListener('change',function(){toggleProgress(progressKey,'roadmap',Number(input.getAttribute('data-roadmap-task')),input.checked);});});
-    resultEl.querySelectorAll('[data-curriculum-task]').forEach(function(input){input.addEventListener('change',function(){toggleProgress(progressKey,'curriculum',Number(input.getAttribute('data-curriculum-task')),input.checked);});});
+    resultEl.querySelectorAll('[data-curriculum-task]').forEach(function(button){button.addEventListener('click',function(){var index=Number(button.getAttribute('data-curriculum-task'));var completed=button.getAttribute('aria-pressed')==='true';toggleProgress(progressKey,'curriculum',index,!completed);button.setAttribute('aria-pressed',String(!completed));button.classList.toggle('is-complete',!completed);button.textContent=!completed?'Completed ✓':'Mark complete';});});
     bindResultActions();
   }
   function bindResultActions(){
@@ -337,11 +338,14 @@
     doc.setTextColor(255,255,255);doc.setFontSize(11);doc.text("Find your path. Build your future.",55,790);
     doc.addPage();y=58;doc.setFillColor(251,251,253);doc.rect(0,0,595,842,"F");
     line("Your recommended path",11,true,"#71717a");line(c.name,28,true,"#111111");line("→ "+c.specialization,16,true,"#15324a");line(c.why,12,false,"#111111");
+    var honest=honestLookFor(c);line("An honest look at the work",11,true,"#71717a");["A typical day","Tools you would use","How technical it is","Common frustrations","Remote potential"].forEach(function(label,i){line(label+": "+honest[i],11,false,"#111111");});
     line("Your specialisation",11,true,"#71717a");line(c.specialization,22,true,"#111111");line(c.oneLiner,12,false,"#111111");
     line("Your situation",11,true,"#71717a");line("Weekly capacity: "+(answers.weeklyHours||"Not selected"),14,true,"#111111");line("Computer skills: "+(answers.computerSkill||5)+" / 10",14,true,"#111111");
     line("Skills you already have",11,true,"#71717a");line(c.have.join(", "),12,false,"#111111");line("Skills to build",11,true,"#71717a");line(c.build.join(", "),12,false,"#111111");
-    line("Start here this week",11,true,"#71717a");line(c.week,14,true,"#111111");line("90-day roadmap",11,true,"#71717a");c.roadmap.forEach(function(x,i){line((i+1)+". "+x,13,true,"#111111");});
-    line("Curriculum",11,true,"#71717a");c.curriculum.forEach(function(x,i){line((i+1)+". "+x,12,false,"#111111");});
+    line("Start here this week",11,true,"#71717a");line(c.week,14,true,"#111111");line("90-day roadmap",11,true,"#71717a");
+    var roadmapTasks=[c.week,"Learn the fundamentals of "+c.build[0]+" with one focused resource.","Set a fixed weekly study slot and protect it.","Work through "+c.build[1]+".","Start your portfolio project: "+c.project,"Share your progress publicly.","Finish and publish your portfolio project.","Update your CV and LinkedIn.","Apply to three roles or pitch one client."];
+    c.roadmap.forEach(function(x,i){line((i+1)+". "+x,13,true,"#111111");roadmapTasks.slice(i*3,i*3+3).forEach(function(task){line("- "+task,11,false,"#111111");});});
+    line("Curriculum",11,true,"#71717a");c.curriculum.forEach(function(x,i){line((i+1)+". "+x,12,true,"#111111");line("Learn: "+(i===0?c.build:c.build.concat(["practice","documentation"])).slice(0,4).join(", "),10,false,"#111111");line("Project: Create a small project that demonstrates "+x.toLowerCase()+".",10,false,"#111111");});
     line("AI for your path",11,true,"#71717a");line(c.ai,12,false,"#111111");line("Personal branding",11,true,"#71717a");line(c.branding,12,true,"#111111");line(c.bio,12,false,"#111111");
     doc.save("pathfinder-result-"+result.key+".pdf");
   }
